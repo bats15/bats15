@@ -33,10 +33,8 @@
 
 ## Featured Projects
 
-### ClipFarmer
-- AI-powered clip extraction system
-- Backend + API integration
-- Focused on real-world usability
+- [ClipFarmer](https://github.com/bats15/ClipFarmer) — Python CLI for AI-powered video clipping.
+- [Nonlinear Diffusion](https://github.com/bats15/dsm_nld) — PyTorch reproduction of an ICML 2024 score-matching method.
 
 ---
 
